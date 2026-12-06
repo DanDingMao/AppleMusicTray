@@ -1,0 +1,10 @@
+source/tray-build/
+source/*.exe
+source/*.o
+source/*.elf
+source/imports.s
+source/link.ld
+source/payload.h
+source/test_setup
+source/test_tray
+__pycache__/

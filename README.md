@@ -72,6 +72,16 @@ Please open a [GitHub Issue](https://github.com/DanDingMao/AppleMusicTray/issues
 
 DanDingMao · v3.0 · 2026-12-06
 
-Independent, unofficial companion. Not affiliated with or endorsed by Apple Inc. Apple Music and associated marks belong to their respective owners. No source-code license has been granted by this repository.
+Independent, unofficial companion. Not affiliated with or endorsed by Apple Inc. Apple Music and associated marks belong to their respective owners. The v3.0 source is published for inspection and reproducibility. No open-source license has been selected yet.
 
-本项目为独立第三方辅助工具，并非 Apple 官方产品，亦未获得 Apple 背书。Apple Music 及相关标识归其权利人所有。目前仓库未授予源代码开源许可。
+本项目为独立第三方辅助工具，并非 Apple 官方产品，亦未获得 Apple 背书。Apple Music 及相关标识归其权利人所有。V3.0 源码已公开，供查阅和复现构建；暂未选择开源许可证。
+
+## Source and build / 源码与构建
+
+The complete v3.0 build inputs are in [source/](source/), including installer, native tray application, media/artwork, build scripts and automated tests. See [build instructions](source/README.txt) or [中文构建说明](source/README.zh-CN.txt).
+
+完整的 V3.0 构建源码、安装器源码、资源生成脚本及测试位于 [source/](source/)。在 Linux x86-64 环境安装 GCC、binutils、Python 3 和 Pillow，进入 source 目录后运行 `bash build_release.sh`。本次从公开源码重新构建，29 组模拟场景通过，生成的安装包 SHA-256 与现有 Release 完全一致。
+
+Rebuilt installer SHA-256: `2ddea25a5c934cfa2950128efe5289350acb65bc70837dab0c74ffa07c111ce1` (identical to the existing published installer in the tested environment).
+
+The original v3.0.0 release tag and binary remain unchanged; the source is now available on the main branch.

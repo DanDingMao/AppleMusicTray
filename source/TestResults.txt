@@ -1,0 +1,55 @@
+  dialog: Installation complete.
+PASS native installer: embedded payload, selected path, install registry, startup and launch
+PASS cancel: no install writes
+  dialog: Uninstall Apple Music Tray? Apple Music and Tray will close. Apple Music and its data will not be removed.
+PASS installed uninstaller launches temporary copy
+  dialog: Apple Music Tray was uninstalled.
+PASS removal parent: UAC worker, per-user registry/shortcut cleanup
+PASS elevated write worker: exact embedded payload and uninstaller
+PASS elevated delete worker: only managed files
+  dialog: Administrator authorization was cancelled or unavailable.
+PASS UAC cancelled: no registry or payload changes
+  dialog: Installation complete.
+PASS original shortcut untouched
+  dialog: Apple Music Tray was uninstalled.
+PASS original shortcut restored on uninstall
+  dialog: Installation complete.
+PASS unrelated shortcut left untouched
+  dialog: Installation complete.
+PASS legacy tray upgrade graceful stop fallback
+  dialog: Uninstall Apple Music Tray? Apple Music and Tray will close. Apple Music and its data will not be removed.
+PASS uninstall stops running tray
+  dialog: Uninstall Apple Music Tray? Apple Music and Tray will close. Apple Music and its data will not be removed.
+PASS uninstall closes separately running Apple Music
+  dialog: Uninstall Apple Music Tray? Apple Music and Tray will close. Apple Music and its data will not be removed.
+  dialog: Could not close Apple Music and Tray. Close both normally, then retry.
+PASS refusal to close Apple Music aborts uninstall
+  dialog: Uninstall Apple Music Tray? Apple Music and Tray will close. Apple Music and its data will not be removed.
+  dialog: Could not close Apple Music and Tray. Close both normally, then retry.
+PASS refusal to close Tray aborts uninstall
+PASS actual tray PE: existing=0 launches=1 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, Apple Music metadata, pointer leave hides
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, unrelated player filtered, pointer leave hides
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, Apple Music metadata, pointer leave hides
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, Apple Music metadata, pointer leave hides
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, Apple Music metadata, pointer leave hides
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, Apple Music metadata, pointer leave hides
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, Apple Music metadata, pointer leave hides
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, Apple Music metadata, pointer leave hides
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, Apple Music metadata, pointer leave hides
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, Apple Music metadata, pointer leave hides
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, Apple Music metadata, pointer leave hides
+PASS actual tray PE: existing=1 launches=0 double-click hide+show PASS single Exit Apple Music menu and tooltip PASS; graceful close=1 exit PASS
+PASS hover: 499ms hidden, 500ms visible, Apple Music metadata, pointer leave hides
