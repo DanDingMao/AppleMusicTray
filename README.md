@@ -1,10 +1,10 @@
-# Apple Music Tray
+# Apple Music Tray – Minimize Apple Music to System Tray on Windows 11
 
 **A lightweight, native Windows 11 system tray companion for the official Apple Music app.**
 
-**专为 Windows 11 官方 Apple Music 客户端设计的轻量原生系统托盘工具。**
+**专为 Windows 11 官方 Apple Music 客户端设计的轻量原生系统托盘工具，支持最小化到托盘、关闭隐藏和迷你播放器。**
 
-[English](#english) · [简体中文](#简体中文)
+[Official website / 产品官网](https://dandingmao.github.io/AppleMusicTray/) · [中文版官网](https://dandingmao.github.io/AppleMusicTray/zh-CN/) · [English](#english) · [简体中文](#简体中文) · [Download / 下载](https://github.com/DanDingMao/AppleMusicTray/releases/latest)
 
 ## Interface previews / 界面预览
 
