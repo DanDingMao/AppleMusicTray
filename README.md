@@ -6,6 +6,23 @@
 
 [English](#english) · [简体中文](#简体中文)
 
+## Interface previews / 界面预览
+
+> Illustrations reconstructed from the v3.0 UI layout, not actual screenshots. Sample track data and fictional artwork. / 根据 v3.0 界面代码绘制的示意图，并非 Windows 实机截图；歌曲信息及封面为虚构示例。
+
+### Now playing / 播放信息悬浮窗
+
+![Now-playing hover card with two artwork-based colors](docs/images/now-playing.svg)
+
+### Tray menu / 托盘右键菜单
+
+![Grouped tray context menu](docs/images/tray-menu.svg)
+
+### Installer / 安装程序
+
+![Native setup window](docs/images/installer.svg)
+
+
 ## English
 
 ### Features
